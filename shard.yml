@@ -1,0 +1,10 @@
+name: ara3501
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Exposure Triangle Light Calculator — works the light for exposure setups: exposure value, ISO stops and equivalent aperture/shutter pairs (ARA 3501, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3501:
+    main: src/main.cr
